@@ -1,0 +1,6 @@
+{
+  "name": "SmileCare Dental Clinic, Nungambakkam",
+  "description": "Gentle, modern dental care in Nungambakkam, Chennai. Book appointments easily on WhatsApp for root canal, implants, whitening, braces, pediatric, and routine dental care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
