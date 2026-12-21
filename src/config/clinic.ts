@@ -1,3 +1,7 @@
+import heroClinicImg from '../assets/images/hero_dental_clinic_1797685988342.jpg';
+import doctorPortraitImg from '../assets/images/doctor_portrait_1797685990646.jpg';
+import sterilizationSuiteImg from '../assets/images/clinic_sterilization_care_1797685991059.jpg';
+
 /**
  * Single Clinic Configuration File
  * Edit the values below to customize this website for any dental clinic in minutes.
@@ -68,15 +72,15 @@ export const CLINIC_CONFIG = {
     { days: 'Sunday', time: 'By Appointment Only' },
   ] as ClinicHours[],
 
-  // Media Assets (generated local images stored in /src/assets/images/)
+  // Media Assets (Vite-bundled ES module imports from /src/assets/images/)
   images: {
-    hero: '/src/assets/images/hero_dental_clinic_1797685988342.jpg',
+    hero: heroClinicImg,
     heroAlt:
       'Sunlit, modern treatment room at SmileCare Dental Clinic in Nungambakkam featuring crisp white cabinetry and soft mint accents',
-    doctor: '/src/assets/images/doctor_portrait_1797685990646.jpg',
+    doctor: doctorPortraitImg,
     doctorAlt:
       'Portrait of Dr. Priya Sharma, BDS, MDS, smiling warmly inside SmileCare Dental Clinic',
-    sterilization: '/src/assets/images/clinic_sterilization_care_1797685991059.jpg',
+    sterilization: sterilizationSuiteImg,
     sterilizationAlt:
       'Class-B autoclave unit and sealed sterile dental instrument pouches on a white quartz counter',
   },

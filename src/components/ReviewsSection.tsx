@@ -71,10 +71,10 @@ export function ReviewsSection() {
                   {review.initials}
                 </div>
                 <div className="min-w-0">
-                  <p className="font-display text-sm font-semibold text-navy-900 truncate">
+                  <p className="font-display text-sm font-semibold text-navy-900">
                     {review.name}
                   </p>
-                  <p className="text-xs text-slate-500 truncate">
+                  <p className="text-xs leading-snug text-slate-500">
                     {review.treatment}
                     <span aria-hidden="true" className="mx-1.5 text-slate-300">
                       ·

@@ -5,7 +5,7 @@ export function Footer() {
   return (
     <>
       <footer className="bg-navy-950 text-slate-300 border-t border-white/10">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-12">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-12 pb-[6.5rem] md:pb-[5.5rem]">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             <div>
               <p className="font-display text-lg font-bold text-white">{CLINIC_CONFIG.name}</p>
